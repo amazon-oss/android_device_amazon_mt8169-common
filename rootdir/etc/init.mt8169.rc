@@ -24,6 +24,9 @@ on init
     write /proc/sys/net/core/rmem_max 8388608
     write /proc/sys/net/core/wmem_max 8388608
 
+    # USB
+    setprop sys.usb.ffs.aio_compat 1
+
 on charger
     # Battery
     mkdir /mnt/vendor/nvcfg
