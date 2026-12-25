@@ -1,6 +1,7 @@
 # Audio
 ro.audio.monitorRotation=true
 ro.audio.usb.period_us=16000
+ro.hardware.audio.primary=amazon_wrapper
 
 # Bluetooth
 ro.bt.bdaddr_path=/data/vendor/bluetooth/bdaddr
